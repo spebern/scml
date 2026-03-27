@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="test" generator_version="1.0">
+    <folder id="0">
+        <file id="0" name="square_red.png" width="32" height="32" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="1" name="square_blue.png" width="16" height="16" pivot_x="0" pivot_y="1"/>
+    </folder>
+    <entity id="0" name="Simple">
+        <animation id="0" name="Move" length="500" interval="100">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                </key>
+                <key id="1" time="250">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="square_red">
+                <key id="0" spin="1">
+                    <object folder="0" file="0" x="0" y="0" angle="0" scale_x="1" scale_y="1" pivot_x="0.25" pivot_y="0.75"/>
+                </key>
+                <key id="1" time="250" spin="1">
+                    <object folder="0" file="0" x="100" y="50" angle="90" scale_x="2" scale_y="2"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="square_blue">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="10" y="20" angle="45"/>
+                </key>
+                <key id="1" time="250" spin="0">
+                    <object folder="0" file="1" x="10" y="20" angle="45"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>
