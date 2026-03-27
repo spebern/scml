@@ -97,6 +97,35 @@ fn simple_blue_static() {
     assert!(approx_eq(blue_t0.angle, blue_t125.angle));
 }
 
+// --- alpha tests ---
+
+#[test]
+fn alpha_default_is_one() {
+    let data = fixture("simple.scml");
+    let anim = data.animation("Move").unwrap();
+    let sprites = data.compute_frame(anim, 0.0);
+    // red square has no 'a' attribute → defaults to 1.0
+    assert!(approx_eq(sprites[0].alpha, 1.0));
+}
+
+#[test]
+fn alpha_parsed_from_attribute() {
+    let data = fixture("simple.scml");
+    let anim = data.animation("Move").unwrap();
+    let sprites = data.compute_frame(anim, 0.0);
+    // blue square key0 has a="0.5"
+    assert!(approx_eq(sprites[1].alpha, 0.5));
+}
+
+#[test]
+fn alpha_interpolated() {
+    let data = fixture("simple.scml");
+    let anim = data.animation("Move").unwrap();
+    // blue square: key0 a=0.5, key1 a=1.0. At t=125 (halfway): 0.75
+    let sprites = data.compute_frame(anim, 125.0);
+    assert!(approx_eq(sprites[1].alpha, 0.75));
+}
+
 // --- bones.scml tests ---
 
 #[test]

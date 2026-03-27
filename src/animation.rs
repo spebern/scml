@@ -43,6 +43,7 @@ fn interpolate_object(a: &ObjectKeyData, b: &ObjectKeyData, t: f32, spin: i8) ->
             (v @ Some(_), None) | (None, v @ Some(_)) => v,
             (None, None) => None,
         },
+        alpha: a.alpha + (b.alpha - a.alpha) * t,
     }
 }
 
@@ -301,6 +302,7 @@ pub(crate) fn compute_frame(
             scale_y: wsy,
             pivot_x: resolved_px,
             pivot_y: resolved_py,
+            alpha: local_obj.alpha,
             z_index: obj_ref.z_index,
         });
     }

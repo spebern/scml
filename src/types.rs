@@ -132,6 +132,7 @@ pub struct ObjectKeyData {
     pub scale_y: f32,
     pub pivot_x: Option<f32>,
     pub pivot_y: Option<f32>,
+    pub alpha: f32,
 }
 
 #[derive(Debug, Clone, PartialEq)]
@@ -144,5 +145,6 @@ pub struct SpriteFrame {
     pub scale_y: f32,
     pub pivot_x: f32,
     pub pivot_y: f32,
+    pub alpha: f32,
     pub z_index: i32,
 }

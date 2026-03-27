@@ -82,7 +82,6 @@ This crate handles parsing and animation evaluation. It does **not** load or ren
 ## Limitations
 
 - Parses only the first `<entity>` in multi-entity files
-- Does not parse per-object alpha/opacity (`a` attribute)
 - Targets SCML version 1.0 (Spriter Pro). Does not support Spriter 2's `.scon` format.
 
 ## License

@@ -26,10 +26,10 @@
             </timeline>
             <timeline id="1" name="square_blue">
                 <key id="0" spin="0">
-                    <object folder="0" file="1" x="10" y="20" angle="45"/>
+                    <object folder="0" file="1" x="10" y="20" angle="45" a="0.5"/>
                 </key>
                 <key id="1" time="250" spin="0">
-                    <object folder="0" file="1" x="10" y="20" angle="45"/>
+                    <object folder="0" file="1" x="10" y="20" angle="45" a="1"/>
                 </key>
             </timeline>
         </animation>

@@ -118,6 +118,7 @@ fn parse_object_key_data(
         scale_y: attr_f32_or(e, b"scale_y", 1.0),
         pivot_x: attr_opt_f32(e, b"pivot_x"),
         pivot_y: attr_opt_f32(e, b"pivot_y"),
+        alpha: attr_f32_or(e, b"a", 1.0),
     })
 }
 
