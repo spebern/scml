@@ -1,5 +1,10 @@
 # scml
 
+[![CI](https://github.com/spebern/scml/actions/workflows/ci.yml/badge.svg)](https://github.com/spebern/scml/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/spebern/scml/branch/main/graph/badge.svg)](https://codecov.io/gh/spebern/scml)
+[![Crates.io](https://img.shields.io/crates/v/scml.svg)](https://crates.io/crates/scml)
+[![docs.rs](https://docs.rs/scml/badge.svg)](https://docs.rs/scml)
+
 Parse and evaluate [Spriter](https://brashmonkey.com/) SCML skeletal animations in Rust.
 
 The only Rust crate for the SCML format. Parses SCML XML files and evaluates animations at arbitrary timestamps, returning computed sprite transforms with bone hierarchy composition.
