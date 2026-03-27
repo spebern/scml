@@ -8,6 +8,7 @@ readme = "README.md"
 description = "Parser and skeletal animation evaluator for Spriter SCML files"
 categories = ["game-development", "graphics", "parser-implementations"]
 keywords = ["scml", "spriter", "animation", "skeletal", "gamedev"]
+repository = "https://github.com/spebern/scml"
 
 [lib]
 name = "scml"
